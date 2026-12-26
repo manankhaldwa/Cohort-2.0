@@ -1,0 +1,50 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #10151b;
+  color: #edf3f4;
+  --surface: #2e3d4d;
+  --panel: #121a22;
+  --muted: #acbcc5;
+  --border: #394955;
+  --accent: #83e2ca;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1120px, 100%); margin: auto; padding: clamp(1rem, 5vw, 4rem); }
+
+.intro { margin-bottom: 2rem; }
+h1 { font-size: clamp(2.25rem, 6vw, 4rem); line-height: 1.08; letter-spacing: -0.045em; margin: 0; }
+.intro p { color: var(--muted); margin: 0.75rem 0 0; }
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.85fr) auto;
+  align-items: end;
+  gap: 0.85rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+label { display: grid; gap: 0.4rem; font-size: 0.9rem; color: var(--muted); }
+select, button { min-height: 44px; padding: 0.55rem 0.75rem; font: inherit; border-radius: 7px; }
+select { width: 100%; color: inherit; background: var(--panel); border: 1px solid var(--border); }
+button { color: #0c2622; background: var(--accent); border: 1px solid transparent; font-weight: 700; cursor: pointer; }
+button:hover { background: #a4efe0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.workspace { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; margin-top: 1rem; }
+.workspace section { min-width: 0; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
+h2 { padding: 0.9rem 1rem; margin: 0; background: var(--surface); border-radius: 12px 12px 0 0; border-bottom: 1px solid var(--border); font-size: 1rem; }
+pre { margin: 0; min-height: 12rem; padding: 1rem; white-space: pre-wrap; overflow-wrap: anywhere; font: 0.875rem/1.65 ui-monospace, Consolas, monospace; }
+pre code { font: inherit; }
+#output { color: var(--accent); }
+#output.error { color: #ffb8b0; }
+
+@media (max-width: 640px) {
+  .controls, .workspace { grid-template-columns: 1fr; }
+  .workspace pre { min-height: 7rem; }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Runnable JavaScript practice exercises covering variables, control flow, loops, functions, arrays, and objects.">
+  <title>JavaScript Foundations</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <h1>JavaScript Foundations</h1>
+      <p>Read and run practice exercises by topic.</p>
+    </header>
+
+    <div class="controls">
+      <label for="topic">Topic <select id="topic"></select></label>
+      <label for="exercise">Exercise <select id="exercise"></select></label>
+      <button type="button" id="run">Run exercise</button>
+    </div>
+
+    <div class="workspace">
+      <section aria-labelledby="exercise-status">
+        <h2 id="exercise-status">Source code</h2>
+        <pre class="source"><code id="source"></code></pre>
+      </section>
+      <section aria-labelledby="output-title">
+        <h2 id="output-title">Output</h2>
+        <pre id="output" role="status"></pre>
+      </section>
+    </div>
+    <noscript>Enable JavaScript to run the exercises.</noscript>
+  </main>
+</body>
+</html>
