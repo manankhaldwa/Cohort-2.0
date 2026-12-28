@@ -306,7 +306,7 @@ const topics = [
           let input = prompt("Enter Your Age");
           let ageOfUser = Number(input);
 
-          if(input === null || input.trim() === "" || isNaN(ageOfUser) || ageOfUser < 0) {
+          if(input === null || input.trim() === "" || !Number.isFinite(ageOfUser) || isNaN(ageOfUser) || ageOfUser < 0) {
               console.log("Invalid age! Please enter the correct positive number.");
           } else if (ageOfUser <= 12) {
               console.log("Kid");
